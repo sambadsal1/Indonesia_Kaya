@@ -1,0 +1,1 @@
+﻿var textForPages = ["Indonesia Kaya Hayatinya","PETA INDONESIA                     PETA                 INDONESIA","","","","","","","KESIMPULAN","TERIMAKASIH"];
